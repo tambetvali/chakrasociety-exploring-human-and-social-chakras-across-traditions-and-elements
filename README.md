@@ -1,3 +1,12 @@
+Blink's free hosting ended and this is where the link was removed:
+
+https://spireason.neocities.org/Additional/webpages
+
+      <div class="section" style="border-left: 4px solid #8b2e00; background: #ffece0;">
+          <h2><span class="emoji">🔥</span> <a href="https://chakrasociety-qfu86ve8.sites.blink.new/" target="_blank">Chakra Society Portal</a></h2>
+          <p>Explore the energetic architecture of consciousness through chakra-based wisdom, somatic alignment, and spiritual integration. A radiant gateway to inner harmony and collective awakening.</p>
+      </div>
+
 # Enhanced Vite React TypeScript Template
 
 This template includes built-in detection for missing CSS variables between your Tailwind config and CSS files.
